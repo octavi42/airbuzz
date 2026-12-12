@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>AirBuzz: your Fitbit Air buzzes when your iPhone does</title>
-<meta name="description" content="AirBuzz makes your Fitbit Air vibrate for the iPhone notifications you pick. Free beta on TestFlight.">
+<meta name="description" content="AirBuzz makes your Fitbit Air vibrate for the iPhone notifications you pick. Free on the App Store.">
 <meta name="theme-color" content="#f8f8f8">
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <meta property="og:title" content="AirBuzz">
-<meta property="og:description" content="Your Fitbit Air buzzes when your iPhone does. Free beta on TestFlight.">
+<meta property="og:description" content="Your Fitbit Air buzzes when your iPhone does. Free on the App Store.">
 <meta property="og:image" content="https://airbuzz.tavi.ceo/assets/og.jpg">
 <meta property="og:url" content="https://airbuzz.tavi.ceo/">
 <meta property="og:type" content="website">
@@ -186,7 +186,7 @@ img, video, canvas { display: block; max-width: 100%; }
 .social a:hover { transform: translateY(-1px); border-color: var(--ink-2); }
 .social svg { width: 16px; height: 16px; fill: currentColor; }
 
-/* TestFlight download popup */
+/* App Store download popup */
 .pop {
   width: min(440px, calc(100vw - 32px)); padding: 34px 28px 22px; border: 0; border-radius: 28px; background: #fff; color: var(--ink);
   text-align: center; box-shadow: 0 40px 80px -30px rgba(0,0,0,.45), 0 2px 8px rgba(0,0,0,.06);
@@ -298,7 +298,7 @@ footer {
         <h2 class="display d3"><span class="wipe"><span>This is the button.</span></span></h2>
         <div class="field-wrap fade">
           <canvas id="field" aria-hidden="true"></canvas>
-          <button class="field-hit" id="field-hit" aria-label="Tap to buzz and join the beta" aria-haspopup="dialog"></button>
+          <button class="field-hit" id="field-hit" aria-label="Tap to buzz and show the App Store link" aria-haspopup="dialog"></button>
         </div>
         <p class="sub fade">Tap it. In the app, your band feels this.</p>
         <nav class="social fade" aria-label="Follow the build">
@@ -316,8 +316,8 @@ footer {
   <dialog class="pop" id="pop" aria-labelledby="pop-title">
     <button class="pop-x" type="button" aria-label="Close" data-close>&times;</button>
     <p class="pop-title" id="pop-title">Get AirBuzz</p>
-    <p class="pop-text">Free on TestFlight. For iPhone and Fitbit Air.</p>
-    <a class="cta" href="https://testflight.apple.com/join/E6KAyDW1" rel="noopener">Join the beta</a>
+    <p class="pop-text">Free for iPhone. Requires a Fitbit Air.</p>
+    <a class="cta" href="https://apps.apple.com/app/id6837801723" rel="noopener">View in App Store</a>
   </dialog>
 </main>
 
